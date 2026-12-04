@@ -1,0 +1,20 @@
+{
+  "name": "partialjson",
+  "package": "partialjson",
+  "version": "1.0.0",
+  "title": "مكتبة partialjson — مكتبة partialjson للغة APL للغة APL",
+  "description": "مكتبة partialjson للغة APL. كلمات عربية للغة APL تلف حزمة partialjson.",
+  "entry": "partialjson_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "partialjson"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "partialjson"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-partialjson"
+}
